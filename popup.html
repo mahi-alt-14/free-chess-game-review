@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Chess Game Review</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img class="logo-badge" src="icons/icon48.png" alt="Free Game Review" />
+        <div class="brand-text">
+          <h1>Free Game Review</h1>
+          <span class="brand-sub">Chess.com Analyzer</span>
+        </div>
+      </div>
+      <span id="status" class="status-pill">Saved</span>
+    </header>
+
+    <div class="platform-list" role="radiogroup" aria-label="Review Platform">
+      <label class="platform-card">
+        <input type="radio" name="platform" value="chessigma" />
+        <img class="platform-logo" src="icons/logo-chessigma.png" alt="Chessigma" />
+        <div class="card-info">
+          <span class="card-name">Chessigma</span>
+          <span class="card-domain">chessigma.com</span>
+        </div>
+        <span class="tag tag-instant">Instant</span>
+        <span class="check-dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </span>
+      </label>
+
+      <label class="platform-card">
+        <input type="radio" name="platform" value="lumichess" />
+        <img class="platform-logo" src="icons/logo-lumichess.svg" alt="Lumichess" />
+        <div class="card-info">
+          <span class="card-name">Lumichess</span>
+          <span class="card-domain">lumichess.com</span>
+        </div>
+        <span class="tag">Auto-PGN</span>
+        <span class="check-dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </span>
+      </label>
+
+      <label class="platform-card">
+        <input type="radio" name="platform" value="chessrank" />
+        <img class="platform-logo" src="icons/logo-chessrank.png" alt="ChessRank.org" />
+        <div class="card-info">
+          <span class="card-name">ChessRank</span>
+          <span class="card-domain">chessrank.org</span>
+        </div>
+        <span class="tag">Auto-PGN</span>
+        <span class="check-dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </span>
+      </label>
+    </div>
+
+    <label class="toggle-row">
+      <span class="toggle-label">Open in new tab</span>
+      <input type="checkbox" id="openInNewTab" />
+      <span class="toggle-slider"></span>
+    </label>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

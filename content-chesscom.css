@@ -1,0 +1,145 @@
+.fcr-btn-row {
+  box-sizing: border-box;
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 4px;
+}
+
+.fcr-btn-row > button,
+.fcr-btn-row > a {
+  box-sizing: border-box !important;
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  width: 0 !important;
+  white-space: nowrap !important;
+  padding-left: 8px !important;
+  padding-right: 8px !important;
+  font-size: 13px !important;
+  line-height: 1.2 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+
+.fcr-review-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #81b64c;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.15;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 4px 0 #4e7827;
+  transition: transform 0.12s ease, background 0.12s ease, box-shadow 0.12s ease;
+  text-decoration: none;
+  user-select: none;
+}
+
+.fcr-review-btn:hover {
+  background: #91c45b;
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 5px 0 #4e7827;
+}
+
+.fcr-review-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 2px 0 #4e7827;
+}
+
+.fcr-review-btn.is-loading {
+  opacity: 0.78;
+  cursor: wait;
+}
+
+.fcr-review-btn.is-loading .fcr-logo-img {
+  animation: fcr-spin 0.9s linear infinite;
+}
+
+.fcr-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fcr-logo-img {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: rgba(0, 0, 0, 0.22);
+  padding: 2px;
+  display: block;
+}
+
+.fcr-label-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-width: 0;
+}
+
+.fcr-label {
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.fcr-platform-badge {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.88;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.fcr-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999999;
+  max-width: 340px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #1f2937;
+  color: #f9fafb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.fcr-toast.fcr-toast-error {
+  background: #7f1d1d;
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+.fcr-toast.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes fcr-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
