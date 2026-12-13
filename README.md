@@ -6,6 +6,14 @@ Because paying just to find out you hung your queen on move 12 is tragic.
 
 ---
 
+## 📸 Screenshots
+
+| In-Game Result Modal | Extension Settings |
+| :---: | :---: |
+| ![Chess.com Game Review Button](assets/chesscom-button.png) | ![Extension Popup](assets/popup.png) |
+
+---
+
 ## ✨ Features
 
 - **Right Where You Need It**: Appears next to Chess.com's **Game Review** button in the game-over modal and post-game panel (and stays out of your way everywhere else).
